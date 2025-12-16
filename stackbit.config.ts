@@ -3,6 +3,18 @@ import { defineStackbitConfig } from '@stackbit/types';
 import { SanityContentSource } from '@stackbit/cms-sanity';
 import { allModelExtensions } from './.stackbit/models';
 
+// stackbit.config.ts
+import { defineStackbitConfig } from "@stackbit/types";
+
+export default defineStackbitConfig({
+  // ...
+  modelExtensions: [
+    // Extend the "Page" and "Post" models by defining them as page models
+    { name: "Page", type: "page" },
+    { name: "Post", type: "page" }
+  ]
+});
+
 export default defineStackbitConfig({
     stackbitVersion: '~0.7.0',
     nodeVersion: '20',
